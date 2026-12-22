@@ -1,2 +1,2 @@
 # Sih-hardware-project
-olar-powered smart drying chamber and compact packaging system for home-based agarbatti artisans (SIH26022)
+solar-powered smart drying chamber and compact packaging system for home-based agarbatti artisans (SIH26022)
